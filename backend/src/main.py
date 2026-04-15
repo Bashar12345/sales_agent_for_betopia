@@ -43,6 +43,8 @@ from src.infrastructure.clients.qdrant_client import QdrantVectorClient
 from src.infrastructure.db.base import Base
 from src.infrastructure.db.session import engine
 
+import utils.transport
+import utils.session
 log = structlog.get_logger()
 
 # Singleton NATS client shared across the app lifecycle
